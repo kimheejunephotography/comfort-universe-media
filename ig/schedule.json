@@ -1,6 +1,6 @@
 {
  "account_instagram": "17841439597972168",
- "approved": "대표 승인 2026-11-28 17:57~17:58 (스토리 1차분 9개 + 쇼츠·릴스 2편)",
+ "approved": "대표 승인 2026-11-28 17:57~17:58 (스토리 1차분 9개 + 쇼츠·릴스 2편) · 12/1 천국 투어 릴스, 애기 심사실 12/10 이동 (대표 18:0x)",
  "items": [
   {
    "date": "2026-11-29",
@@ -75,6 +75,25 @@
    "url": "https://raw.githubusercontent.com/kimheejunephotography/comfort-universe-media/main/shorts/S1130_piyong_mischief_v2.mp4",
    "fallback_url": "https://cdn.jsdelivr.net/gh/kimheejunephotography/comfort-universe-media@main/shorts/S1130_piyong_mischief_v2.mp4",
    "note": "11/30 쇼츠를 다른 날 스토리로 재사용(대표 17:57 허용)"
+  },
+  {
+   "date": "2026-12-01",
+   "slot": "17:30",
+   "order": 1,
+   "kind": "reel",
+   "url": "https://raw.githubusercontent.com/kimheejunephotography/comfort-universe-media/main/shorts/S_paradise_tour_v1.mp4",
+   "fallback_url": "https://cdn.jsdelivr.net/gh/kimheejunephotography/comfort-universe-media@main/shorts/S_paradise_tour_v1.mp4",
+   "caption": "쥐구멍 하나 지나면… 고양이 천국까지 1분 투어 🐾\n위로 흐르는 폭포, 낮에 뜬 달 두 개, 재채기하는 꽃, 세상 진지한 참치캔 근위대.\n여기 살고 싶은 곳 하나만 골라 봐 👇\n\nA 1-minute tour through the mouse hole to cat paradise 🐾\nUpside-down waterfalls, two daytime moons, a sneezing flower, very serious tuna-can guards.\nPick the spot you'd live in 👇\n\n#콤포트유니버스 #COMFORTUNIVERSE #고양이천국 #삐용이 #고양이 #애니메이션 #catanimation #cuteanimation #reels"
+  },
+  {
+   "date": "2026-12-10",
+   "slot": "17:30",
+   "order": 1,
+   "kind": "reel",
+   "url": "https://raw.githubusercontent.com/kimheejunephotography/comfort-universe-media/main/shorts/S1201_aegie_judge_v2.mp4",
+   "fallback_url": "https://cdn.jsdelivr.net/gh/kimheejunephotography/comfort-universe-media@main/shorts/S1201_aegie_judge_v2.mp4",
+   "caption": "애기 심사실, 오늘의 결과는… 😼\n쿠션 탑을 무너뜨린 신입의 운명은? 전체 이야기는 1화에서.\n너도 애기한테 심사받고 싶은 거 있어? 댓글로 👇\n\nAegie's Judging Room: today's verdict… 😼\nWhat happens to the new kid who wrecked her cushion tower? Full story in Episode 1.\nWant Aegie to judge something? Comment below 👇\n\n#콤포트유니버스 #COMFORTUNIVERSE #애기 #삐용이 #고양이 #애니메이션 #catanimation #cuteanimation #reels",
+   "note": "본편 1화 공개(12/9) 다음 날 — 대표 18:0x 결정"
   }
  ]
 }
