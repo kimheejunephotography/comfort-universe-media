@@ -1,0 +1,80 @@
+{
+ "account_instagram": "17841439597972168",
+ "approved": "대표 승인 2026-11-28 17:57~17:58 (스토리 1차분 9개 + 쇼츠·릴스 2편)",
+ "items": [
+  {
+   "date": "2026-11-29",
+   "slot": "08:30",
+   "kind": "story_image",
+   "url": "https://raw.githubusercontent.com/kimheejunephotography/comfort-universe-media/main/ig/stories_v2/1129_0830_morning.jpg"
+  },
+  {
+   "date": "2026-11-29",
+   "slot": "12:30",
+   "kind": "story_image",
+   "url": "https://raw.githubusercontent.com/kimheejunephotography/comfort-universe-media/main/ig/stories_v2/1129_1230_vs.jpg"
+  },
+  {
+   "date": "2026-11-30",
+   "slot": "08:30",
+   "kind": "story_image",
+   "url": "https://raw.githubusercontent.com/kimheejunephotography/comfort-universe-media/main/ig/stories_v2/1130_0830_morning.jpg"
+  },
+  {
+   "date": "2026-11-30",
+   "slot": "12:30",
+   "kind": "story_image",
+   "url": "https://raw.githubusercontent.com/kimheejunephotography/comfort-universe-media/main/ig/stories_v2/1130_1230_quiz.jpg"
+  },
+  {
+   "date": "2026-11-30",
+   "slot": "17:30",
+   "order": 1,
+   "kind": "reel",
+   "url": "https://raw.githubusercontent.com/kimheejunephotography/comfort-universe-media/main/shorts/S1130_piyong_mischief_v2.mp4",
+   "fallback_url": "https://cdn.jsdelivr.net/gh/kimheejunephotography/comfort-universe-media@main/shorts/S1130_piyong_mischief_v2.mp4",
+   "caption": "아무도 안 혼내는 장난 😼\n주인은 또 테니스. 컵을 톡, 톡… 쿠션은 전부 바닥으로… 근데 아무도 안 혼내.\n너는 혼자 있을 때 뭐 해? 👇\n\nMischief is no fun when nobody scolds you 😼\nHome alone: tap, tap… every cushion on the floor… and nobody says a word.\nWhat do YOU do home alone? 👇\n\n#콤포트유니버스 #COMFORTUNIVERSE #삐용이 #고양이 #검은고양이 #애니메이션 #catanimation #cuteanimation #reels"
+  },
+  {
+   "date": "2026-11-30",
+   "slot": "17:30",
+   "order": 2,
+   "kind": "story_image",
+   "url": "https://raw.githubusercontent.com/kimheejunephotography/comfort-universe-media/main/ig/stories_v2/1130_1740_newshort.jpg"
+  },
+  {
+   "date": "2026-11-30",
+   "slot": "21:00",
+   "kind": "story_image",
+   "url": "https://raw.githubusercontent.com/kimheejunephotography/comfort-universe-media/main/ig/stories_v2/1130_2100_answer.jpg"
+  },
+  {
+   "date": "2026-12-01",
+   "slot": "08:30",
+   "kind": "story_image",
+   "url": "https://raw.githubusercontent.com/kimheejunephotography/comfort-universe-media/main/ig/stories_v2/1201_0830_morning.jpg"
+  },
+  {
+   "date": "2026-12-01",
+   "slot": "12:30",
+   "kind": "story_image",
+   "url": "https://raw.githubusercontent.com/kimheejunephotography/comfort-universe-media/main/ig/stories_v2/1201_1230_recruit.jpg"
+  },
+  {
+   "date": "2026-12-01",
+   "slot": "21:00",
+   "order": 1,
+   "kind": "story_image",
+   "url": "https://raw.githubusercontent.com/kimheejunephotography/comfort-universe-media/main/ig/stories_v2/1201_2100_fact.jpg"
+  },
+  {
+   "date": "2026-12-01",
+   "slot": "21:00",
+   "order": 2,
+   "kind": "story_video",
+   "url": "https://raw.githubusercontent.com/kimheejunephotography/comfort-universe-media/main/shorts/S1130_piyong_mischief_v2.mp4",
+   "fallback_url": "https://cdn.jsdelivr.net/gh/kimheejunephotography/comfort-universe-media@main/shorts/S1130_piyong_mischief_v2.mp4",
+   "note": "11/30 쇼츠를 다른 날 스토리로 재사용(대표 17:57 허용)"
+  }
+ ]
+}
