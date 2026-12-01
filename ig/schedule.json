@@ -1,6 +1,6 @@
 {
  "account_instagram": "17841439597972168",
- "approved": "대표 승인 2026-11-28 17:57~17:58 (스토리 1차분 9개 + 쇼츠·릴스 2편) · 12/1 파라다이스 투어 릴스, 애기 심사실 12/10 이동 (대표 18:0x) · 11/29 17:30 캐러셀 피드 10장(대표 컨펌 2026-11-29 06:09) · 11/29 21:00 캐러셀 피드 2(스토리 8종 4:5 재구성, 표지 식빵 vs 발라당 — 대표 지시 2026-11-29 06:14) · 12/2 스토리 3장(로고만, 키용이·쿠션에 박힌 삐용이·공 든 삐용이 — 대표 컨펌 2026-12-02 02:56)",
+ "approved": "대표 승인 2026-11-28 17:57~17:58 (스토리 1차분 9개 + 쇼츠·릴스 2편) · 12/1 파라다이스 투어 릴스, 애기 심사실 12/10 이동 (대표 18:0x) · 11/29 17:30 캐러셀 피드 10장(대표 컨펌 2026-11-29 06:09) · 11/29 21:00 캐러셀 피드 2(스토리 8종 4:5 재구성, 표지 식빵 vs 발라당 — 대표 지시 2026-11-29 06:14) · 12/2 스토리 3장(로고만, 키용이·쿠션에 박힌 삐용이·공 든 삐용이 — 대표 컨펌 2026-12-02 02:56) · 12/2 04:10 대표 지시: 1화 쇼츠·릴스 10편(한글·영문 자막) 하루 2개씩 — 12/2 2편은 04:17 직접 게시, 12/3~12/6 8편 예약",
  "items": [
   {
    "date": "2026-11-29",
@@ -103,6 +103,62 @@
    "slot": "21:00",
    "kind": "story_image",
    "url": "https://raw.githubusercontent.com/kimheejunephotography/comfort-universe-media/main/ig/stories_v2/1202_2100_piyong.jpg"
+  },
+  {
+   "date": "2026-12-03",
+   "slot": "12:30",
+   "kind": "reel",
+   "url": "https://raw.githubusercontent.com/kimheejunephotography/comfort-universe-media/main/shorts/ep1/ep1_s03_achoo.mp4",
+   "caption": "에취꽃 조심! 🌸\nBeware the Achoo Flower.\n\n1화 본편은 유튜브 '콤포트 유니버스'에서.\nFull episode on YouTube: COMFORT UNIVERSE\n\n#콤포트유니버스 #삐용이 #고양이애니메이션 #comfortuniverse"
+  },
+  {
+   "date": "2026-12-03",
+   "slot": "17:30",
+   "kind": "reel",
+   "url": "https://raw.githubusercontent.com/kimheejunephotography/comfort-universe-media/main/shorts/ep1/ep1_s04_guide.mp4",
+   "caption": "길을 아는 척하는 키용이.\nKiyong, the guide who is a little lost.\n\n1화 본편은 유튜브 '콤포트 유니버스'에서.\nFull episode on YouTube: COMFORT UNIVERSE\n\n#콤포트유니버스 #삐용이 #고양이애니메이션 #comfortuniverse"
+  },
+  {
+   "date": "2026-12-04",
+   "slot": "12:30",
+   "kind": "reel",
+   "url": "https://raw.githubusercontent.com/kimheejunephotography/comfort-universe-media/main/shorts/ep1/ep1_s05_munk.mp4",
+   "caption": "말 안 하는 뭉크. 아니, 하는데 우리가 못 알아들어.\nMunk doesn't talk. Well, he does.\n\n1화 본편은 유튜브 '콤포트 유니버스'에서.\nFull episode on YouTube: COMFORT UNIVERSE\n\n#콤포트유니버스 #삐용이 #고양이애니메이션 #comfortuniverse"
+  },
+  {
+   "date": "2026-12-04",
+   "slot": "17:30",
+   "kind": "reel",
+   "url": "https://raw.githubusercontent.com/kimheejunephotography/comfort-universe-media/main/shorts/ep1/ep1_s06_nabi.mp4",
+   "caption": "담장 위가 내 자리야.\nNabi, the cat on the wall.\n\n1화 본편은 유튜브 '콤포트 유니버스'에서.\nFull episode on YouTube: COMFORT UNIVERSE\n\n#콤포트유니버스 #삐용이 #고양이애니메이션 #comfortuniverse"
+  },
+  {
+   "date": "2026-12-05",
+   "slot": "12:30",
+   "kind": "reel",
+   "url": "https://raw.githubusercontent.com/kimheejunephotography/comfort-universe-media/main/shorts/ep1/ep1_s07_paradise.mp4",
+   "caption": "여기가 고양이 파라다이스야?\nIs this Cat Paradise?\n\n1화 본편은 유튜브 '콤포트 유니버스'에서.\nFull episode on YouTube: COMFORT UNIVERSE\n\n#콤포트유니버스 #삐용이 #고양이애니메이션 #comfortuniverse"
+  },
+  {
+   "date": "2026-12-05",
+   "slot": "17:30",
+   "kind": "reel",
+   "url": "https://raw.githubusercontent.com/kimheejunephotography/comfort-universe-media/main/shorts/ep1/ep1_s08_out.mp4",
+   "caption": "\"넌 탈락이야.\"\n\"You're out.\"\n\n1화 본편은 유튜브 '콤포트 유니버스'에서.\nFull episode on YouTube: COMFORT UNIVERSE\n\n#콤포트유니버스 #삐용이 #고양이애니메이션 #comfortuniverse"
+  },
+  {
+   "date": "2026-12-06",
+   "slot": "12:30",
+   "kind": "reel",
+   "url": "https://raw.githubusercontent.com/kimheejunephotography/comfort-universe-media/main/shorts/ep1/ep1_s09_cushion.mp4",
+   "caption": "쿠션이 도망간다고?!\nThe cushions run away?!\n\n1화 본편은 유튜브 '콤포트 유니버스'에서.\nFull episode on YouTube: COMFORT UNIVERSE\n\n#콤포트유니버스 #삐용이 #고양이애니메이션 #comfortuniverse"
+  },
+  {
+   "date": "2026-12-06",
+   "slot": "17:30",
+   "kind": "reel",
+   "url": "https://raw.githubusercontent.com/kimheejunephotography/comfort-universe-media/main/shorts/ep1/ep1_s10_collapse.mp4",
+   "caption": "다섯 개까지 쌓았는데…\nFive stacked, and then…\n\n1화 본편은 유튜브 '콤포트 유니버스'에서.\nFull episode on YouTube: COMFORT UNIVERSE\n\n#콤포트유니버스 #삐용이 #고양이애니메이션 #comfortuniverse"
   }
  ]
 }
