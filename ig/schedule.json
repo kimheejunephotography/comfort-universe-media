@@ -1,6 +1,6 @@
 {
  "account_instagram": "17841439597972168",
- "approved": "대표 승인 2026-11-28 17:57~17:58 (스토리 1차분 9개 + 쇼츠·릴스 2편) · 12/1 파라다이스 투어 릴스, 애기 심사실 12/10 이동 (대표 18:0x) · 11/29 17:30 캐러셀 피드 10장(대표 컨펌 2026-11-29 06:09) · 11/29 21:00 캐러셀 피드 2(스토리 8종 4:5 재구성, 표지 식빵 vs 발라당 — 대표 지시 2026-11-29 06:14)",
+ "approved": "대표 승인 2026-11-28 17:57~17:58 (스토리 1차분 9개 + 쇼츠·릴스 2편) · 12/1 파라다이스 투어 릴스, 애기 심사실 12/10 이동 (대표 18:0x) · 11/29 17:30 캐러셀 피드 10장(대표 컨펌 2026-11-29 06:09) · 11/29 21:00 캐러셀 피드 2(스토리 8종 4:5 재구성, 표지 식빵 vs 발라당 — 대표 지시 2026-11-29 06:14) · 12/2 스토리 3장(로고만, 키용이·쿠션에 박힌 삐용이·공 든 삐용이 — 대표 컨펌 2026-12-02 02:56)",
  "items": [
   {
    "date": "2026-11-29",
@@ -85,6 +85,24 @@
    "order": 1,
    "kind": "story_image",
    "url": "https://raw.githubusercontent.com/kimheejunephotography/comfort-universe-media/main/ig/stories_v2/1201_2100_fact.jpg"
+  },
+  {
+   "date": "2026-12-02",
+   "slot": "08:30",
+   "kind": "story_image",
+   "url": "https://raw.githubusercontent.com/kimheejunephotography/comfort-universe-media/main/ig/stories_v2/1202_0830_kiyong.jpg"
+  },
+  {
+   "date": "2026-12-02",
+   "slot": "12:30",
+   "kind": "story_image",
+   "url": "https://raw.githubusercontent.com/kimheejunephotography/comfort-universe-media/main/ig/stories_v2/1202_1230_cushion.jpg"
+  },
+  {
+   "date": "2026-12-02",
+   "slot": "21:00",
+   "kind": "story_image",
+   "url": "https://raw.githubusercontent.com/kimheejunephotography/comfort-universe-media/main/ig/stories_v2/1202_2100_piyong.jpg"
   }
  ]
 }
