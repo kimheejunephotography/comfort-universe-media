@@ -1,6 +1,6 @@
 {
  "account_instagram": "17841439597972168",
- "approved": "대표 승인 2026-11-28 17:57~17:58 (스토리 1차분 9개 + 쇼츠·릴스 2편) · 12/1 파라다이스 투어 릴스, 애기 심사실 12/10 이동 (대표 18:0x) · 11/29 17:30 캐러셀 피드 10장(대표 컨펌 2026-11-29 06:09) · 11/29 21:00 캐러셀 피드 2(스토리 8종 4:5 재구성, 표지 식빵 vs 발라당 — 대표 지시 2026-11-29 06:14) · 12/2 스토리 3장(로고만, 키용이·쿠션에 박힌 삐용이·공 든 삐용이 — 대표 컨펌 2026-12-02 02:56) · 12/2 04:10 대표 지시: 1화 쇼츠·릴스 10편(한글·영문 자막) 하루 2개씩 — 12/2 2편은 04:17 직접 게시, 12/3~12/6 8편 예약",
+ "approved": "대표 승인 2026-11-28 17:57~17:58 (스토리 1차분 9개 + 쇼츠·릴스 2편) · 12/1 파라다이스 투어 릴스, 애기 심사실 12/10 이동 (대표 18:0x) · 11/29 17:30 캐러셀 피드 10장(대표 컨펌 2026-11-29 06:09) · 11/29 21:00 캐러셀 피드 2(스토리 8종 4:5 재구성, 표지 식빵 vs 발라당 — 대표 지시 2026-11-29 06:14) · 12/2 스토리 3장(로고만, 키용이·쿠션에 박힌 삐용이·공 든 삐용이 — 대표 컨펌 2026-12-02 02:56) · 12/2 04:10 대표 지시: 1화 쇼츠·릴스 10편(한글·영문 자막) 하루 2개씩 — 12/2 2편은 04:17 직접 게시, 12/3~12/6 8편 예약 · 12/2 04:10 대표 지시: 피드 매일 1·스토리 매일 3~6(본편과 무관) — 12/3~12/5 피드 3건·스토리 9장(로고만) 12/2 09:2x 등록",
  "items": [
   {
    "date": "2026-11-29",
@@ -159,6 +159,101 @@
    "kind": "reel",
    "url": "https://raw.githubusercontent.com/kimheejunephotography/comfort-universe-media/main/shorts/ep1/ep1_s10_collapse.mp4",
    "caption": "다섯 개까지 쌓았는데…\nFive stacked, and then…\n\n1화 본편은 유튜브 '콤포트 유니버스'에서.\nFull episode on YouTube: COMFORT UNIVERSE\n\n#콤포트유니버스 #삐용이 #고양이애니메이션 #comfortuniverse"
+  },
+  {
+   "date": "2026-12-03",
+   "slot": "08:30",
+   "order": 1,
+   "kind": "story_image",
+   "url": "https://raw.githubusercontent.com/kimheejunephotography/comfort-universe-media/main/ig/2026-12-03/stories/1203_0830_story.jpg"
+  },
+  {
+   "date": "2026-12-03",
+   "slot": "12:30",
+   "order": 1,
+   "kind": "story_image",
+   "url": "https://raw.githubusercontent.com/kimheejunephotography/comfort-universe-media/main/ig/2026-12-03/stories/1203_1230_story.jpg"
+  },
+  {
+   "date": "2026-12-03",
+   "slot": "21:00",
+   "order": 1,
+   "kind": "story_image",
+   "url": "https://raw.githubusercontent.com/kimheejunephotography/comfort-universe-media/main/ig/2026-12-03/stories/1203_2100_story.jpg"
+  },
+  {
+   "date": "2026-12-03",
+   "slot": "08:30",
+   "order": 2,
+   "kind": "carousel",
+   "urls": [
+    "https://raw.githubusercontent.com/kimheejunephotography/comfort-universe-media/main/ig/2026-12-03/feed/1203_feed_01.jpg",
+    "https://raw.githubusercontent.com/kimheejunephotography/comfort-universe-media/main/ig/2026-12-03/feed/1203_feed_02.jpg",
+    "https://raw.githubusercontent.com/kimheejunephotography/comfort-universe-media/main/ig/2026-12-03/feed/1203_feed_03.jpg"
+   ],
+   "caption": "삐용이 찾기. 어디 있게?\nFind Piyong.\n\n#콤포트유니버스 #삐용이 #고양이애니메이션 #comfortuniverse"
+  },
+  {
+   "date": "2026-12-04",
+   "slot": "08:30",
+   "order": 1,
+   "kind": "story_image",
+   "url": "https://raw.githubusercontent.com/kimheejunephotography/comfort-universe-media/main/ig/2026-12-04/stories/1204_0830_story.jpg"
+  },
+  {
+   "date": "2026-12-04",
+   "slot": "12:30",
+   "order": 1,
+   "kind": "story_image",
+   "url": "https://raw.githubusercontent.com/kimheejunephotography/comfort-universe-media/main/ig/2026-12-04/stories/1204_1230_story.jpg"
+  },
+  {
+   "date": "2026-12-04",
+   "slot": "21:00",
+   "order": 1,
+   "kind": "story_image",
+   "url": "https://raw.githubusercontent.com/kimheejunephotography/comfort-universe-media/main/ig/2026-12-04/stories/1204_2100_story.jpg"
+  },
+  {
+   "date": "2026-12-04",
+   "slot": "08:30",
+   "order": 2,
+   "kind": "carousel",
+   "urls": [
+    "https://raw.githubusercontent.com/kimheejunephotography/comfort-universe-media/main/ig/2026-12-04/feed/1204_feed_01.jpg",
+    "https://raw.githubusercontent.com/kimheejunephotography/comfort-universe-media/main/ig/2026-12-04/feed/1204_feed_02.jpg",
+    "https://raw.githubusercontent.com/kimheejunephotography/comfort-universe-media/main/ig/2026-12-04/feed/1204_feed_03.jpg"
+   ],
+   "caption": "쿠션 언덕, 풍덩.\nCushion Hill, splash.\n\n#콤포트유니버스 #삐용이 #고양이애니메이션 #comfortuniverse"
+  },
+  {
+   "date": "2026-12-05",
+   "slot": "08:30",
+   "order": 1,
+   "kind": "story_image",
+   "url": "https://raw.githubusercontent.com/kimheejunephotography/comfort-universe-media/main/ig/2026-12-05/stories/1205_0830_story.jpg"
+  },
+  {
+   "date": "2026-12-05",
+   "slot": "12:30",
+   "order": 1,
+   "kind": "story_image",
+   "url": "https://raw.githubusercontent.com/kimheejunephotography/comfort-universe-media/main/ig/2026-12-05/stories/1205_1230_story.jpg"
+  },
+  {
+   "date": "2026-12-05",
+   "slot": "21:00",
+   "order": 1,
+   "kind": "story_image",
+   "url": "https://raw.githubusercontent.com/kimheejunephotography/comfort-universe-media/main/ig/2026-12-05/stories/1205_2100_story.jpg"
+  },
+  {
+   "date": "2026-12-05",
+   "slot": "08:30",
+   "order": 2,
+   "kind": "image_post",
+   "url": "https://raw.githubusercontent.com/kimheejunephotography/comfort-universe-media/main/ig/2026-12-05/feed/1205_feed_01.jpg",
+   "caption": "안아 줘.\nHug?\n\n#콤포트유니버스 #삐용이 #고양이애니메이션 #comfortuniverse"
   }
  ]
 }
