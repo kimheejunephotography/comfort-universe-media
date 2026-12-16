@@ -1,70 +1,103 @@
 {
-  "rule": "하루 1편, 같은 파일·같은 캡션을 유튜브 쇼츠·인스타 릴스·틱톡에 같은 시각(대표 12/16 05:08)",
-  "items": [
-    {
-      "date": "2026-12-16",
-      "slot": "17:30",
-      "id": "EP2_S1_cave",
-      "url": "https://raw.githubusercontent.com/kimheejunephotography/comfort-universe-media/main/shorts/ep2/EP2_S1_cave.mp4",
-      "yt_title": "깜깜한 동굴에서 '내 옆!'만 외치는 고양이ㅋㅋ | 콤포트 유니버스 #Shorts",
-      "caption": "깜깜한 동굴, 공 빛은 꺼졌고 삐용이는 계속 \"내 옆!\"이래. 근데 키용이가 잡고 있는 건 누구?\nPitch-dark cave. Piyong keeps saying \"right next to you.\" So who is Kiyong holding?\n\n2화 본편은 유튜브 '콤포트 유니버스'에서\nFull episode on YouTube: COMFORT UNIVERSE\nAI 애니메이션 · AI-animated\n\n#콤포트유니버스 #comfortuniverse #삐용이 #키용이 #뭉크 #고양이애니메이션 #shorts",
-      "hook": "깜깜한 동굴에서 / '내 옆!'만 외치는 고양이ㅋㅋ",
-      "posted": {
-        "youtube": {
-          "id": "9ymdhoFYFXM",
-          "url": "https://www.youtube.com/shorts/9ymdhoFYFXM"
-        },
-        "instagram": {
-          "id": "18090087272320527"
-        },
-        "story": {
-          "id": "18044561321892724"
-        },
-        "tiktok": {
-          "status": "failed",
-          "reason": "TikTok이 GitHub 주소를 거부(URL 소유 확인), Higgsfield 가져오기도 실패"
-        }
-      }
+ "rule": "하루 1편, 같은 파일·같은 캡션을 유튜브 쇼츠·인스타 릴스·틱톡에 같은 시각(대표 12/16 05:08)",
+ "items": [
+  {
+   "date": "2026-12-16",
+   "slot": "17:30",
+   "id": "EP2_S1_cave",
+   "url": "https://raw.githubusercontent.com/kimheejunephotography/comfort-universe-media/main/shorts/ep2/EP2_S1_cave.mp4",
+   "yt_title": "깜깜한 동굴에서 '내 옆!'만 외치는 고양이ㅋㅋ | 콤포트 유니버스 #Shorts",
+   "caption": "깜깜한 동굴, 공 빛은 꺼졌고 삐용이는 계속 \"내 옆!\"이래. 근데 키용이가 잡고 있는 건 누구?\nPitch-dark cave. Piyong keeps saying \"right next to you.\" So who is Kiyong holding?\n\n2화 본편은 유튜브 '콤포트 유니버스'에서\nFull episode on YouTube: COMFORT UNIVERSE\nAI 애니메이션 · AI-animated\n\n#콤포트유니버스 #comfortuniverse #삐용이 #키용이 #뭉크 #고양이애니메이션 #shorts",
+   "hook": "깜깜한 동굴에서 / '내 옆!'만 외치는 고양이ㅋㅋ",
+   "posted": {
+    "youtube": {
+     "id": "9ymdhoFYFXM",
+     "url": "https://www.youtube.com/shorts/9ymdhoFYFXM"
     },
-    {
-      "date": "2026-12-17",
-      "slot": "17:30",
-      "id": "EP2_S2_walkingbox",
-      "url": "https://raw.githubusercontent.com/kimheejunephotography/comfort-universe-media/main/shorts/ep2/EP2_S2_walkingbox.mp4",
-      "yt_title": "근위대 앞을 '걸어 다니는 상자'로 통과함ㅋㅋㅋ | 콤포트 유니버스 #Shorts",
-      "caption": "근위대 앞을 지나가는 법: 상자가 되면 된다. 발은… 신경 쓰지 말 것.\nHow to get past the guards: become a box. Ignore the feet.\n\n2화 본편은 유튜브 '콤포트 유니버스'에서\nFull episode on YouTube: COMFORT UNIVERSE\nAI 애니메이션 · AI-animated\n\n#콤포트유니버스 #comfortuniverse #삐용이 #키용이 #뭉크 #고양이애니메이션 #shorts",
-      "hook": "우린 상자야. / 발 달린 상자.",
-      "posted": {}
+    "instagram": {
+     "id": "18090087272320527"
     },
-    {
-      "date": "2026-12-18",
-      "slot": "17:30",
-      "id": "EP2_S3_ribbonsky",
-      "url": "https://raw.githubusercontent.com/kimheejunephotography/comfort-universe-media/main/shorts/ep2/EP2_S3_ribbonsky.mp4",
-      "yt_title": "리본 한 번 물었다가 하늘까지 끌려간 고양이ㄷㄷ | 콤포트 유니버스 #Shorts",
-      "caption": "물기둥 타고 올라가다 눈앞에 리본이 지나가면? 고양이라면 물어야지. 그다음은… 하늘.\nA ribbon floats by on the way up the water column. A cat bites. Then: sky.\n\n2화 본편은 유튜브 '콤포트 유니버스'에서\nFull episode on YouTube: COMFORT UNIVERSE\nAI 애니메이션 · AI-animated\n\n#콤포트유니버스 #comfortuniverse #삐용이 #키용이 #뭉크 #고양이애니메이션 #shorts",
-      "hook": "리본 물었다가 / 하늘로 끌려감ㄷㄷ",
-      "posted": {}
+    "story": {
+     "id": "18044561321892724"
     },
-    {
-      "date": "2026-12-19",
-      "slot": "17:30",
-      "id": "EP2_S5_seven",
-      "url": "https://raw.githubusercontent.com/kimheejunephotography/comfort-universe-media/main/shorts/ep2/EP2_S5_seven.mp4",
-      "yt_title": "줍지 말랬는데 일곱 개 주워 온 고양이ㅋㅋㅋ | 콤포트 유니버스 #Shorts",
-      "caption": "리본 달린 건 줍지 말라고 했다. 뭉크는 일곱 개를 안고 있다. 공 대신이라고 한다.\nRule: don't pick up anything with a ribbon. Munk is holding seven.\n\n2화 본편은 유튜브 '콤포트 유니버스'에서\nFull episode on YouTube: COMFORT UNIVERSE\nAI 애니메이션 · AI-animated\n\n#콤포트유니버스 #comfortuniverse #삐용이 #키용이 #뭉크 #고양이애니메이션 #shorts",
-      "hook": "줍지 말랬는데 / 일곱 개 주워 온 고양이",
-      "posted": {}
-    },
-    {
-      "date": "2026-12-20",
-      "slot": "17:30",
-      "id": "EP2_S4_cloudbed",
-      "url": "https://raw.githubusercontent.com/kimheejunephotography/comfort-universe-media/main/shorts/ep2/EP2_S4_cloudbed.mp4",
-      "yt_title": "공 찾자마자 구름을 내 침대로 찜한 고양이ㅋㅋ | 콤포트 유니버스 #Shorts",
-      "caption": "뭉크 공 되찾기 성공. 그다음 할 일: 구름 위에서 \"내 침대!\" 열 번 외치기.\nBall: recovered. Next task: yell \"my bed!\" ten times on a cloud.\n\n2화 본편은 유튜브 '콤포트 유니버스'에서\nFull episode on YouTube: COMFORT UNIVERSE\nAI 애니메이션 · AI-animated\n\n#콤포트유니버스 #comfortuniverse #삐용이 #키용이 #뭉크 #고양이애니메이션 #shorts",
-      "hook": "공 찾고 나서 / 구름 침대 독차지한 고양이",
-      "posted": {}
+    "tiktok": {
+     "status": "failed",
+     "reason": "TikTok이 GitHub 주소를 거부(URL 소유 확인), Higgsfield 가져오기도 실패"
     }
-  ]
+   }
+  },
+  {
+   "date": "2026-12-17",
+   "slot": "17:30",
+   "id": "EP2_S2_walkingbox",
+   "url": "https://raw.githubusercontent.com/kimheejunephotography/comfort-universe-media/main/shorts/ep2/EP2_S2_walkingbox.mp4",
+   "yt_title": "근위대 앞을 '걸어 다니는 상자'로 통과함ㅋㅋㅋ | 콤포트 유니버스 #Shorts",
+   "caption": "근위대 앞을 지나가는 법: 상자가 되면 된다. 발은… 신경 쓰지 말 것.\nHow to get past the guards: become a box. Ignore the feet.\n\n2화 본편은 유튜브 '콤포트 유니버스'에서\nFull episode on YouTube: COMFORT UNIVERSE\nAI 애니메이션 · AI-animated\n\n#콤포트유니버스 #comfortuniverse #삐용이 #키용이 #뭉크 #고양이애니메이션 #shorts",
+   "hook": "우린 상자야. / 발 달린 상자.",
+   "posted": {}
+  },
+  {
+   "date": "2026-12-18",
+   "slot": "17:30",
+   "id": "EP2_S3_ribbonsky",
+   "url": "https://raw.githubusercontent.com/kimheejunephotography/comfort-universe-media/main/shorts/ep2/EP2_S3_ribbonsky.mp4",
+   "yt_title": "리본 한 번 물었다가 하늘까지 끌려간 고양이ㄷㄷ | 콤포트 유니버스 #Shorts",
+   "caption": "물기둥 타고 올라가다 눈앞에 리본이 지나가면? 고양이라면 물어야지. 그다음은… 하늘.\nA ribbon floats by on the way up the water column. A cat bites. Then: sky.\n\n2화 본편은 유튜브 '콤포트 유니버스'에서\nFull episode on YouTube: COMFORT UNIVERSE\nAI 애니메이션 · AI-animated\n\n#콤포트유니버스 #comfortuniverse #삐용이 #키용이 #뭉크 #고양이애니메이션 #shorts",
+   "hook": "리본 물었다가 / 하늘로 끌려감ㄷㄷ",
+   "posted": {}
+  },
+  {
+   "date": "2026-12-19",
+   "slot": "17:30",
+   "id": "EP2_S5_seven",
+   "url": "https://raw.githubusercontent.com/kimheejunephotography/comfort-universe-media/main/shorts/ep2/EP2_S5_seven.mp4",
+   "yt_title": "줍지 말랬는데 일곱 개 주워 온 고양이ㅋㅋㅋ | 콤포트 유니버스 #Shorts",
+   "caption": "리본 달린 건 줍지 말라고 했다. 뭉크는 일곱 개를 안고 있다. 공 대신이라고 한다.\nRule: don't pick up anything with a ribbon. Munk is holding seven.\n\n2화 본편은 유튜브 '콤포트 유니버스'에서\nFull episode on YouTube: COMFORT UNIVERSE\nAI 애니메이션 · AI-animated\n\n#콤포트유니버스 #comfortuniverse #삐용이 #키용이 #뭉크 #고양이애니메이션 #shorts",
+   "hook": "줍지 말랬는데 / 일곱 개 주워 온 고양이",
+   "posted": {}
+  },
+  {
+   "date": "2026-12-20",
+   "slot": "17:30",
+   "id": "EP2_S4_cloudbed",
+   "url": "https://raw.githubusercontent.com/kimheejunephotography/comfort-universe-media/main/shorts/ep2/EP2_S4_cloudbed.mp4",
+   "yt_title": "공 찾자마자 구름을 내 침대로 찜한 고양이ㅋㅋ | 콤포트 유니버스 #Shorts",
+   "caption": "뭉크 공 되찾기 성공. 그다음 할 일: 구름 위에서 \"내 침대!\" 열 번 외치기.\nBall: recovered. Next task: yell \"my bed!\" ten times on a cloud.\n\n2화 본편은 유튜브 '콤포트 유니버스'에서\nFull episode on YouTube: COMFORT UNIVERSE\nAI 애니메이션 · AI-animated\n\n#콤포트유니버스 #comfortuniverse #삐용이 #키용이 #뭉크 #고양이애니메이션 #shorts",
+   "hook": "공 찾고 나서 / 구름 침대 독차지한 고양이",
+   "posted": {}
+  },
+  {
+   "date": "2026-12-21",
+   "slot": "17:30",
+   "id": "EP2_SG1",
+   "url": "https://raw.githubusercontent.com/kimheejunephotography/comfort-universe-media/main/shorts/ep2/EP2_SG1.mp4",
+   "yt_title": "풀길 따라 공 찾기♪ | 콤포트 유니버스 #Shorts",
+   "caption": "풀잎 길을 따라 뭉크의 공을 찾으러 출발! 셋이 함께라면 처음 가는 길도 신나게 걸을 수 있어요.\nFollowing the grass trail, three friends go find Munk’s ball!\n\n2화 본편은 유튜브 '콤포트 유니버스'에서\nFull episode on YouTube: COMFORT UNIVERSE\nAI 애니메이션 · AI-animated\n\n#콤포트유니버스 #comfortuniverse #삐용이 #키용이 #뭉크 #고양이애니메이션 #동요 #shorts",
+   "hook": "풀길 따라 사뿐사뿐 / 공아 기다려, 우리가 간다♪",
+   "kind": "song",
+   "posted": {}
+  },
+  {
+   "date": "2026-12-22",
+   "slot": "17:30",
+   "id": "EP2_SG2",
+   "url": "https://raw.githubusercontent.com/kimheejunephotography/comfort-universe-media/main/shorts/ep2/EP2_SG2.mp4",
+   "yt_title": "구름 풀밭 통통통♪ | 콤포트 유니버스 #Shorts",
+   "caption": "통통 튀는 구름 풀밭에서 더 높이 둥실! 반짝이는 곳까지 신나게 날아가 봐요.\nBounce across the cloud field and fly toward the sparkle!\n\n2화 본편은 유튜브 '콤포트 유니버스'에서\nFull episode on YouTube: COMFORT UNIVERSE\nAI 애니메이션 · AI-animated\n\n#콤포트유니버스 #comfortuniverse #삐용이 #키용이 #뭉크 #고양이애니메이션 #동요 #shorts",
+   "hook": "구름 풀밭 통통통 / 귀 하나만큼 더 높이♪",
+   "kind": "song",
+   "posted": {}
+  },
+  {
+   "date": "2026-12-23",
+   "slot": "17:30",
+   "id": "EP2_SG3",
+   "url": "https://raw.githubusercontent.com/kimheejunephotography/comfort-universe-media/main/shorts/ep2/EP2_SG3.mp4",
+   "yt_title": "노래하면 별이 켜져♪ | 콤포트 유니버스 #Shorts",
+   "caption": "어두운 동굴도 작은 노래 하나면 반짝반짝! 친구들이 함께 부르니 별빛이 켜져요.\nA tiny song lights up the cave with sparkling stars!\n\n2화 본편은 유튜브 '콤포트 유니버스'에서\nFull episode on YouTube: COMFORT UNIVERSE\nAI 애니메이션 · AI-animated\n\n#콤포트유니버스 #comfortuniverse #삐용이 #키용이 #뭉크 #고양이애니메이션 #동요 #shorts",
+   "hook": "깜깜해도 노래하면 / 별빛이 톡톡 켜져♪",
+   "kind": "song",
+   "posted": {}
+  }
+ ]
 }
