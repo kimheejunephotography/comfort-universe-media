@@ -1,5 +1,5 @@
 {
- "rule": "하루 1편, 같은 파일·같은 캡션을 유튜브 쇼츠·인스타 릴스·틱톡에 같은 시각(대표 12/16 05:08) · date_fixed=true 항목은 요일·날짜에 맞춘 편이라 날짜를 옮기지 않는다(다른 편과 맞바꾸기도 금지)",
+ "rule": "하루 1편, 같은 파일·같은 캡션을 유튜브 쇼츠·인스타 릴스·틱톡에 같은 시각(대표 12/16 05:08) · date_fixed=true 항목은 요일·날짜에 맞춘 편이라 날짜를 옮기지 않는다(다른 편과 맞바꾸기도 금지) · 본편 가로 장면을 가운데 넣고 위아래를 흐리게 채운 형식(EP2_S* 등)은 당분간 게시 금지(대표 12/26 06:47). 빈 날이 있어도 paused 항목으로 채우지 않는다",
  "items": [
   {
    "date": "2026-12-16",
@@ -261,12 +261,12 @@
   {
    "date": "2026-12-26",
    "slot": "17:30",
-   "id": "EP2_S8_house",
-   "url": "https://raw.githubusercontent.com/kimheejunephotography/comfort-universe-media/main/shorts/ep2/EP2_S8_house.mp4",
-   "yt_title": "남의 집에 몰래 들어간 고양이ㅋㅋ | 콤포트 유니버스 #Shorts",
-   "caption": "공 찾다가 리본의 집에 쏙 들어갔다. 차갑고 동그란 것들 사이에서 삐용이가 한 일은… 불 켜 두기.\nWe snuck into the ribbon's home looking for the ball. Piyong's move: leave a light on.\n\n2화 본편은 유튜브 '콤포트 유니버스'에서\nFull episode on YouTube: COMFORT UNIVERSE\nAI 애니메이션 · AI-animated\n\n#콤포트유니버스 #comfortuniverse #삐용이 #키용이 #뭉크 #고양이애니메이션 #shorts",
-   "hook": "남의 집에서 뭐 해 (몰래 들어감)",
-   "kind": "scene",
+   "id": "SH1230_one_bite",
+   "url": "https://raw.githubusercontent.com/kimheejunephotography/comfort-universe-media/main/shorts/daily/SH1230_one_bite.mp4",
+   "yt_title": "\"난 안 먹어\" 해 놓고 한 입만 하는 고양이ㅋㅋ | 콤포트 유니버스 #Shorts",
+   "caption": "라면 먹을 사람? \"난 안 먹어.\" …한 입만. (한 입)\n\"I'm good.\" …just one bite. (one bite)\n\nAI로 만들었어요 · Made with AI\n\n#콤포트유니버스 #comfortuniverse #삐용이 #키용이 #뭉크 #고양이애니메이션 #한입만 #shorts",
+   "hook": "안 먹는다더니 한 입에 한 그릇 (공감+반전)",
+   "kind": "original",
    "posted": {}
   },
   {
@@ -305,17 +305,6 @@
    "posted": {}
   },
   {
-   "date": "2026-12-30",
-   "slot": "17:30",
-   "id": "SH1230_one_bite",
-   "url": "https://raw.githubusercontent.com/kimheejunephotography/comfort-universe-media/main/shorts/daily/SH1230_one_bite.mp4",
-   "yt_title": "\"난 안 먹어\" 해 놓고 한 입만 하는 고양이ㅋㅋ | 콤포트 유니버스 #Shorts",
-   "caption": "라면 먹을 사람? \"난 안 먹어.\" …한 입만. (한 입)\n\"I'm good.\" …just one bite. (one bite)\n\nAI로 만들었어요 · Made with AI\n\n#콤포트유니버스 #comfortuniverse #삐용이 #키용이 #뭉크 #고양이애니메이션 #한입만 #shorts",
-   "hook": "안 먹는다더니 한 입에 한 그릇 (공감+반전)",
-   "kind": "original",
-   "posted": {}
-  },
-  {
    "date": "2026-12-31",
    "slot": "17:30",
    "id": "SH1231_new_year_plan",
@@ -338,6 +327,19 @@
    "kind": "original",
    "posted": {},
    "date_fixed": true
+  }
+ ],
+ "paused": [
+  {
+   "slot": "17:30",
+   "id": "EP2_S8_house",
+   "url": "https://raw.githubusercontent.com/kimheejunephotography/comfort-universe-media/main/shorts/ep2/EP2_S8_house.mp4",
+   "yt_title": "남의 집에 몰래 들어간 고양이ㅋㅋ | 콤포트 유니버스 #Shorts",
+   "caption": "공 찾다가 리본의 집에 쏙 들어갔다. 차갑고 동그란 것들 사이에서 삐용이가 한 일은… 불 켜 두기.\nWe snuck into the ribbon's home looking for the ball. Piyong's move: leave a light on.\n\n2화 본편은 유튜브 '콤포트 유니버스'에서\nFull episode on YouTube: COMFORT UNIVERSE\nAI 애니메이션 · AI-animated\n\n#콤포트유니버스 #comfortuniverse #삐용이 #키용이 #뭉크 #고양이애니메이션 #shorts",
+   "hook": "남의 집에서 뭐 해 (몰래 들어감)",
+   "kind": "scene",
+   "posted": {},
+   "reason": "대표 12/26 06:47: 본편 가로 장면+위아래 흐림+큰 제목 형식은 당분간 쇼츠·릴스로 만들거나 올리지 않음"
   }
  ]
 }
