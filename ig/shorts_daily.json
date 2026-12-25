@@ -1,5 +1,5 @@
 {
- "rule": "하루 1편, 같은 파일·같은 캡션을 유튜브 쇼츠·인스타 릴스·틱톡에 같은 시각(대표 12/16 05:08)",
+ "rule": "하루 1편, 같은 파일·같은 캡션을 유튜브 쇼츠·인스타 릴스·틱톡에 같은 시각(대표 12/16 05:08) · date_fixed=true 항목은 요일·날짜에 맞춘 편이라 날짜를 옮기지 않는다(다른 편과 맞바꾸기도 금지)",
  "items": [
   {
    "date": "2026-12-16",
@@ -278,7 +278,8 @@
    "caption": "일요일 낮 2시, 딱 10분만 자려고 했는데… 왜 깜깜해? 지각이다!!!\nJust a 10-minute Sunday nap… why is it dark?!\n\nAI로 만들었어요 · Made with AI\n\n#콤포트유니버스 #comfortuniverse #삐용이 #키용이 #뭉크 #고양이애니메이션 #낮잠 #shorts",
    "hook": "지각인 줄 알았는데 아직 일요일 (착각 반전)",
    "kind": "original",
-   "posted": {}
+   "posted": {},
+   "date_fixed": true
   },
   {
    "date": "2026-12-28",
@@ -289,7 +290,8 @@
    "caption": "월요일. 못 일어나겠으면… 이불째 출근하면 된다. 근데 팀장님도?\nMonday. Can't get out of bed? Bring the bed.\n\nAI로 만들었어요 · Made with AI\n\n#콤포트유니버스 #comfortuniverse #삐용이 #키용이 #뭉크 #고양이애니메이션 #월요병 #shorts",
    "hook": "월요일 이불째 출근, 팀장도 이불 (공감+반전)",
    "kind": "original",
-   "posted": {}
+   "posted": {},
+   "date_fixed": true
   },
   {
    "date": "2026-12-29",
@@ -322,7 +324,8 @@
    "caption": "내년 계획: 기상! 운동! 저축! …작년에도 똑같던데? 한결같은 게 장점이지.\nNew Year plan: same as last year. Consistency is my strength.\n\nAI로 만들었어요 · Made with AI\n\n#콤포트유니버스 #comfortuniverse #삐용이 #키용이 #뭉크 #고양이애니메이션 #새해계획 #shorts",
    "hook": "새해 계획이 작년과 똑같음 (공감)",
    "kind": "original",
-   "posted": {}
+   "posted": {},
+   "date_fixed": true
   },
   {
    "date": "2027-01-01",
@@ -333,7 +336,8 @@
    "caption": "오늘 연차 냈다!!! 후훗, 나만 쉰다. …응? 오늘 빨간 날인데.\nI took today OFF!!! …Huh? It's a holiday.\n\nAI로 만들었어요 · Made with AI\n\n#콤포트유니버스 #comfortuniverse #삐용이 #키용이 #뭉크 #고양이애니메이션 #연차 #shorts",
    "hook": "연차 냈는데 공휴일 (착각 반전)",
    "kind": "original",
-   "posted": {}
+   "posted": {},
+   "date_fixed": true
   }
  ]
 }
