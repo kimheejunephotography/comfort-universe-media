@@ -324,7 +324,10 @@
    "id": "1230_20_v18",
    "kind": "story_video",
    "url": "https://raw.githubusercontent.com/kimheejunephotography/comfort-universe-media/main/ig/ep3_story/1230_20_v18.mp4",
-   "posted": null,
+   "posted": {
+    "id": "18460475884135013",
+    "at": "2026-12-30T20:14:31+09:00"
+   },
    "url_link": "https://raw.githubusercontent.com/kimheejunephotography/comfort-universe-media/main/ig/ep3_story_link/1230_20_v18.mp4",
    "sticker_center": [
     0.5,
