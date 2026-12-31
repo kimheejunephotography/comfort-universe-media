@@ -356,7 +356,10 @@
    "id": "1231_09_t5",
    "kind": "story_image",
    "url": "https://raw.githubusercontent.com/kimheejunephotography/comfort-universe-media/main/ig/ep3_story/1231_09_t5.jpg",
-   "posted": {"id": "17940005985141936", "at": "2026-12-31T09:13:57+09:00"},
+   "posted": {
+    "id": "17940005985141936",
+    "at": "2026-12-31T09:13:57+09:00"
+   },
    "url_link": "https://raw.githubusercontent.com/kimheejunephotography/comfort-universe-media/main/ig/ep3_story_link/1231_09_t5.jpg",
    "sticker_center": [
     0.5,
@@ -369,7 +372,10 @@
    "id": "1231_12_v05",
    "kind": "story_video",
    "url": "https://raw.githubusercontent.com/kimheejunephotography/comfort-universe-media/main/ig/ep3_story/1231_12_v05.mp4",
-   "posted": {"id": "17961218880328946", "at": "2026-12-31T12:14:01+09:00"},
+   "posted": {
+    "id": "17961218880328946",
+    "at": "2026-12-31T12:14:01+09:00"
+   },
    "url_link": "https://raw.githubusercontent.com/kimheejunephotography/comfort-universe-media/main/ig/ep3_story_link/1231_12_v05.mp4",
    "sticker_center": [
     0.5,
@@ -382,7 +388,10 @@
    "id": "1231_15_q3",
    "kind": "story_image",
    "url": "https://raw.githubusercontent.com/kimheejunephotography/comfort-universe-media/main/ig/ep3_story/1231_15_q3.jpg",
-   "posted": {"id": "18180207517457256", "at": "2026-12-31T15:14:04+09:00"},
+   "posted": {
+    "id": "18180207517457256",
+    "at": "2026-12-31T15:14:04+09:00"
+   },
    "url_link": "https://raw.githubusercontent.com/kimheejunephotography/comfort-universe-media/main/ig/ep3_story_link/1231_15_q3.jpg",
    "sticker_center": [
     0.5,
@@ -395,7 +404,10 @@
    "id": "1231_18_v12",
    "kind": "story_video",
    "url": "https://raw.githubusercontent.com/kimheejunephotography/comfort-universe-media/main/ig/ep3_story/1231_18_v12.mp4",
-   "posted": {"id": "18440175376150439", "at": "2026-12-31T18:14:10+09:00"},
+   "posted": {
+    "id": "18440175376150439",
+    "at": "2026-12-31T18:14:10+09:00"
+   },
    "url_link": "https://raw.githubusercontent.com/kimheejunephotography/comfort-universe-media/main/ig/ep3_story_link/1231_18_v12.mp4",
    "sticker_center": [
     0.5,
@@ -408,7 +420,10 @@
    "id": "1231_20_v14",
    "kind": "story_video",
    "url": "https://raw.githubusercontent.com/kimheejunephotography/comfort-universe-media/main/ig/ep3_story/1231_20_v14.mp4",
-   "posted": null,
+   "posted": {
+    "id": "18586737871076742",
+    "at": "2026-12-31T20:14:13+09:00"
+   },
    "url_link": "https://raw.githubusercontent.com/kimheejunephotography/comfort-universe-media/main/ig/ep3_story_link/1231_20_v14.mp4",
    "sticker_center": [
     0.5,
