@@ -564,7 +564,10 @@
    "id": "0102_12_v11",
    "kind": "story_video",
    "url": "https://raw.githubusercontent.com/kimheejunephotography/comfort-universe-media/main/ig/ep3_story/0102_12_v11.mp4",
-   "posted": null,
+   "posted": {
+    "id": "18179744980461832",
+    "at": "2027-01-02T12:14:02+09:00"
+   },
    "url_link": "https://raw.githubusercontent.com/kimheejunephotography/comfort-universe-media/main/ig/ep3_story_link/0102_12_v11.mp4",
    "sticker_center": [
     0.5,
