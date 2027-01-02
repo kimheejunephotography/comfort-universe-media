@@ -548,7 +548,10 @@
    "id": "0102_09_t7",
    "kind": "story_image",
    "url": "https://raw.githubusercontent.com/kimheejunephotography/comfort-universe-media/main/ig/ep3_story/0102_09_t7.jpg",
-   "posted": null,
+   "posted": {
+    "id": "18135176533872746",
+    "at": "2027-01-02T09:13:40+09:00"
+   },
    "url_link": "https://raw.githubusercontent.com/kimheejunephotography/comfort-universe-media/main/ig/ep3_story_link/0102_09_t7.jpg",
    "sticker_center": [
     0.5,
