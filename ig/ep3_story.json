@@ -580,7 +580,10 @@
    "id": "0102_15_q6",
    "kind": "story_image",
    "url": "https://raw.githubusercontent.com/kimheejunephotography/comfort-universe-media/main/ig/ep3_story/0102_15_q6.jpg",
-   "posted": null,
+   "posted": {
+    "id": "18100754336176083",
+    "at": "2027-01-02T15:14:03+09:00"
+   },
    "url_link": "https://raw.githubusercontent.com/kimheejunephotography/comfort-universe-media/main/ig/ep3_story_link/0102_15_q6.jpg",
    "sticker_center": [
     0.5,
